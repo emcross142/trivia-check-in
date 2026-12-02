@@ -159,6 +159,8 @@ public class TriviaCheckIn {
     }
 
     public static String decode(String text) {
+        text = text.replace("\\/", "/");
+
         return new String(
                 Base64.getDecoder().decode(text),
                 StandardCharsets.UTF_8);
